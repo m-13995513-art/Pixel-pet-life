@@ -1,0 +1,6 @@
+{
+  "name": "PIXEL PET LIFE",
+  "description": "A cozy pixel-art virtual pet game featuring 36 original pets, room decorating, fashion dress-up, quests, collections, and 8 playable arcade mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
